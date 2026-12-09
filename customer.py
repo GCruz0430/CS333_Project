@@ -1,8 +1,11 @@
 import random
 
 class Customer:
-    def __init__(self, menu, rng=random):
-        self.order = rng.choice(menu)
+    def __init__(self, menu,):
+        self.order = self.change_order(menu)
+
+    def change_order(self, menu):
+        self.order = random.choice(menu)
 
     def order(self):
         #Print text for customer order
