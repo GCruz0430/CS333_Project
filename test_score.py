@@ -57,6 +57,12 @@ class TestScore(unittest.TestCase):
             sc.add_to_total_score_drinks(10)
             #Initial perfect (+10) + perfect * multiplier (+20) = 30
             self.assertIn("30", sc.final_score())
+
+    def test_multiplier_capped_at_5(self):
+        sc = Score()
+        for i in range(7):
+            sc.add_to_total_score_drinks(10)
+        self.assertTrue(sc.multiplier == 5)
         
 if __name__ == "__main__":
     unittest.main()

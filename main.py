@@ -15,10 +15,10 @@ HOW TO PLAY
 - Each customer orders a drink from the menu.
 - Type the ingredients to make it, separated by commas.
   Order doesn't matter, but you need exactly the right ingredients.
-- A perfect drink earns 5 points. One mistake (a missing or extra
+- A perfect drink earns 10 points. One mistake (a missing or extra
   ingredient) earns 5 points. More than that earns nothing.
 - Serve perfect drinks in a row to build a multiplier (+1 per drink,
-  up to 10x). Any imperfect drink resets it.
+  up to 5x). Any imperfect drink resets it.
 - The shift ends after the last customer. Aim for a high score!
 """
 
