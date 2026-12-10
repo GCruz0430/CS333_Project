@@ -7,7 +7,8 @@ class TestCustomer(unittest.TestCase):
     def setUp(self):
         self.latte = Recipe("Latte", ["espresso", "steamed milk"])
         self.customer = Customer([self.latte]) 
-    
+
+    #Unit tests
     def test_greeting_says_proper_drink(self):
         self.assertIn("Latte", self.customer.greeting())
 

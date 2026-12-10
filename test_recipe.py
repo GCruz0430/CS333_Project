@@ -2,6 +2,7 @@ import unittest
 from recipe import Recipe
 
 class TestRecipe(unittest.TestCase):
+    #Unit tests
     def test_get_name(self):
         obj = Recipe("Latte", ["espresso", "steamed milk"]) 
         self.assertEqual(obj.get_name(), "Latte")

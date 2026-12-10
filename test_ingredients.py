@@ -2,6 +2,7 @@ import unittest
 import ingredients as ing
 
 class TestIngredients(unittest.TestCase):
+    #Unit tests
     def test_valid_ingredient(self):
         self.assertTrue(ing.is_valid_ingredient("espresso"))
 
