@@ -1,6 +1,6 @@
 from game import Game
 from recipe import MENU
-from ingredients import VALID_INGREDIENTS
+from ingredients import VALID_INGREDIENTS, get_all_ingredients
 
 #Difficulty determines how many customers the player will serve.
 DIFFICULTIES = {
@@ -69,6 +69,7 @@ def play_game(shift_length, input_fn=input, output_fn=print):
     output_fn(game.summary())
 
 def main(input_fn=input, output_fn=print):
+    print(get_all_ingredients())
     #Welcome message
     output_fn("Welcome to the Cafe!")
     while True:

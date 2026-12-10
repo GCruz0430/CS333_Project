@@ -9,9 +9,6 @@ class Recipe:
 
     def get_name(self):
         return self.name
-    
-    def get_recipe_ingredients(self):
-        return self.ingredients()
 
 #List of valid drinks
 MENU = [Recipe("Latte", ["espresso", "steamed milk"]),
