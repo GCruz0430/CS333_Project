@@ -10,7 +10,8 @@ class TestCustomer(unittest.TestCase):
 
     #Unit tests
     def test_greeting_says_proper_drink(self):
-        self.assertNotIn("Latte", self.customer.greeting())
+        #Random comment
+        self.assertIn("Latte", self.customer.greeting())
 
     def test_performance_returns_10_if_perfect(self):
         ingr = ["espresso", "steamed milk"]
