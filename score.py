@@ -1,5 +1,3 @@
-from decimal import Decimal
-
 class Score:
     def __init__(self):
         self.total = 0
@@ -7,22 +5,25 @@ class Score:
         self.drinks_served = 0
 
     def add_to_total_score_drinks(self, points):
-        #Player serves customer and returned points from customer are added to the total.
-        #Points are multiplied by player's multiplier (consecutive perfect drinks)
         self.drinks_served += 1
-        earned_points = points * self.multiplier
+        if points == 10:
+            earned_points = points * self.multiplier
+        else:
+            earned_points = points
         self.total += earned_points
+        self.update_multiplier(points)
+        return earned_points
 
     def update_multiplier(self, points):
-        #If player serves drink perfectly, they will get a 0.1 bonus to the multiplier.
-        #Multiplier is capped at 2.
+        #If player serves drink perfectly, they will get a bonus to the multiplier.
+        #Multiplier is capped at 5.
         #Otherwise, reset multiplier back to 1.
         if points == 10:
-            self.multiplier = min((self.multiplier + Decimal("0.1")), 2)
+            self.multiplier = min((self.multiplier + 1), 5)
         else:
             self.multiplier = 1
 
     def final_score(self):
-        return f"Served {self.drinks_served} drinks. Final score: {self.total:g}"
+        return f"Served {self.drinks_served} drinks. Final score: {self.total}"
 
     
