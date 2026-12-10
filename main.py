@@ -69,7 +69,6 @@ def play_game(shift_length, input_fn=input, output_fn=print):
     output_fn(game.summary())
 
 def main(input_fn=input, output_fn=print):
-    print(get_all_ingredients())
     #Welcome message
     output_fn("Welcome to the Cafe!")
     while True:
