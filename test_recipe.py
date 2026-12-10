@@ -12,5 +12,17 @@ class TestRecipe(unittest.TestCase):
         player_ingredients = set(ingr)
         self.assertTrue(obj.matches(player_ingredients))
 
+    def test_matches_in_order(self):
+        obj = Recipe("Latte", ["espresso", "steamed milk"]) 
+        ingr = ["espresso", "steamed milk"]
+        player_ingredients = set(ingr)
+        self.assertTrue(obj.matches(player_ingredients))
+
+    def test_false_if_not_matching(self):
+        obj = Recipe("Latte", ["espresso", "steamed milk"]) 
+        ingr = ["oat milk", "espresso"]
+        player_ingredients = set(ingr)
+        self.assertFalse(obj.matches(player_ingredients))
+    
 if __name__ == "__main__":
     unittest.main()
